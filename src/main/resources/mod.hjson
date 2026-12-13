@@ -1,0 +1,8 @@
+name: "player-skin-mod"
+displayName: "Custom Player Skin"
+author: "Franek"
+main: "pl.playerskin.PlayerSkinMod"
+description: "Podmienia grafike jednostki gracza na wlasny plik PNG."
+version: "1.0"
+minGameVersion: 160
+java: true

@@ -1,0 +1,17 @@
+cd ~/Documents/projects/mindustry-skin-mod
+gradle jar --offline --rerun-tasks
+
+set D8 /home/frank/Android/Sdk/build-tools/36.0.0/d8
+set ANDROID_JAR (find /home/frank/Android/Sdk/platforms -name "android.jar" 2>/dev/null | sort -V | tail -n 1)
+
+rm -rf build/dex
+mkdir -p build/dex
+
+if test -n "$ANDROID_JAR"
+    "$D8" --lib "$ANDROID_JAR" --classpath (find libs -name "*.jar" 2>/dev/null) --output build/dex build/libs/PlayerSkinMod.jar
+else
+    "$D8" --classpath (find libs -name "*.jar" 2>/dev/null) --output build/dex build/libs/PlayerSkinMod.jar
+end
+
+jar uf build/libs/PlayerSkinMod.jar -C build/dex classes.dex
+jar tf build/libs/PlayerSkinMod.jar | grep classes.dex

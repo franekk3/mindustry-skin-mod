@@ -1,0 +1,21 @@
+# Gradle build & cache
+build/
+.gradle/
+out/
+
+# Tymczasowe pliki / DEX / lokalne artefakty
+*.dex
+*.class
+*.log
+*.tmp
+
+# IDE / edytory
+.idea/
+*.iml
+.vscode/
+*.swp
+*~
+
+# Pliki systemowe
+.DS_Store
+Thumbs.db

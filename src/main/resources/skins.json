@@ -1,0 +1,20 @@
+{
+  "skins": [
+    {
+      "name": "Monika",
+      "path": "sprites/monika.png"
+    },
+    {
+      "name": "Yuri",
+      "path": "sprites/yuri.png"
+    },
+    {
+      "name": "Sayori",
+      "path": "sprites/sayori.png"
+    },
+    {
+      "name": "Natsuki",
+      "path": "sprites/natsuki.png"
+    }
+  ]
+}
